@@ -1,5 +1,7 @@
 # Welcome to the Donar wiki!
+# **Donar is under development. There is not release yet.**
 
+# Basic requierements
 ## Language
 User interface language of Donar is English. It could be localized later.
 
